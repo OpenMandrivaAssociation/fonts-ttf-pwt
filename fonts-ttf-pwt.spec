@@ -3,7 +3,7 @@
 Summary: Fonts to replace commonly used Microsoft Windows Fonts
 Name: fonts-ttf-pwt
 Version: 0.5
-Release: 3
+Release: 4
 License: open
 Group: System/Fonts/True type
 URL: https://www.pingwinsoft.ru/system/uploads/7/original/fonts_test.zip?1276003553
